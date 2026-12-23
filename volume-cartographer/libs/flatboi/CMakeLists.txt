@@ -11,6 +11,7 @@ include(FetchContent)
 set(FLATBOI_PASTIX_TAG "v6.4.0" CACHE STRING "PaStiX tag to fetch")
 if(FLATBOI_PASTIX_TAG STREQUAL "v6.4.0")
     # The official release includes spm and the recursive CMake submodules.
+    # Archive and digest follow ScrollPrize/villa's upstream release fix.
     # Use its verified HTTPS archive so unattended builds do not depend on
     # the Git server's availability. Keep the same solver version.
     FetchContent_Declare(pastix
